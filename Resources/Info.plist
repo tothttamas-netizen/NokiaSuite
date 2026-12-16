@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleExecutable</key>
+	<string>NokiaSuite</string>
+	<key>CFBundleIconFile</key>
+	<string>NokiaSuite.icns</string>
+	<key>CFBundleIdentifier</key>
+	<string>app.nokiasuite.classic</string>
+	<key>CFBundleName</key>
+	<string>NokiaSuite</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>2.2.5</string>
+	<key>CFBundleVersion</key>
+	<string>10</string>
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>A Nokia 6310i helyi Bluetooth-kapcsolatához.</string>
+</dict>
+</plist>

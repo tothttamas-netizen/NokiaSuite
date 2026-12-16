@@ -1,0 +1,12 @@
+.DS_Store
+build/
+*.nokia6310i
+*.vcf
+*.csv
+*.rtttl
+*.ott
+*.rng
+*.wav
+*.json
+*.png
+Csengőhang-mentések/
